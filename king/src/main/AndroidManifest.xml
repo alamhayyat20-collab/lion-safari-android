@@ -1,0 +1,21 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <package android:name="com.alamhayyat.safariwatch.mamalion" />
+        <package android:name="com.alamhayyat.safariwatch.cctv" />
+        <package android:name="com.alamhayyat.safariwatch" />
+    </queries>
+    <application
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:dataExtractionRules="@xml/backup_rules"
+        android:icon="@drawable/mama_lion_icon"
+        android:label="King Apps"
+        android:theme="@style/KingTheme">
+        <activity android:name=".KingActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

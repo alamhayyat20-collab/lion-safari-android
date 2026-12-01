@@ -5,3 +5,5 @@ dependencyResolutionManagement {
 }
 rootProject.name = "LionSafari"
 include ':app'
+
+include ':king'
